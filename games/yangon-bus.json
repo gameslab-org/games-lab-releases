@@ -3,53 +3,39 @@
   "name": "Yangon Bus",
   "android": {
     "appId": "com.gameslab.yangonbus",
-    "version": "0.2.5",
-    "versionCode": 2005,
+    "version": "0.2.8",
+    "versionCode": 2008,
     "minSdk": 26,
     "minAndroid": "8.0",
-    "tag": "yangon-bus-v0.2.5",
-    "url": "https://github.com/gameslab-org/games-lab-releases/releases/download/yangon-bus-v0.2.5/yangon-bus.apk",
-    "page": "https://github.com/gameslab-org/games-lab-releases/releases/tag/yangon-bus-v0.2.5",
-    "sha256": "ab9631c625ac62fba89d5fa31e6d69da707462080087a53935cc7526e3ea8367",
-    "size": 38957648,
-    "publishedAt": "2026-12-26T04:58:27.535Z",
-    "since": "0.2.1",
+    "tag": "yangon-bus-v0.2.8",
+    "url": "https://github.com/gameslab-org/games-lab-releases/releases/download/yangon-bus-v0.2.8/yangon-bus.apk",
+    "page": "https://github.com/gameslab-org/games-lab-releases/releases/tag/yangon-bus-v0.2.8",
+    "sha256": "ab8ff32958eb99474be1829d82b6e023f928839ef781f2e9a0d23ad4013298ef",
+    "size": 40604792,
+    "publishedAt": "2026-12-29T07:31:27.058Z",
+    "since": "0.2.5",
     "changes": [
       {
-        "version": "0.2.5",
+        "version": "0.2.8",
+        "day": "29 December 2026",
+        "lines": [
+          "- Add recorded audio and refine roads and vehicles"
+        ]
+      },
+      {
+        "version": "0.2.7",
         "day": "26 December 2026",
         "lines": [
-          "- Take work off a slow phone's frame without changing the picture",
-          "  - A kind of car or a figure with none of it near is no longer made ready and sent to the graphics card",
-          "  - A mesh sends only the instances it draws, not all the room it has",
-          "  - The matrices of the scene are worked out only for what has moved",
-          "  - The buildings in view are found without reading each one back in every picture",
-          "  - A shader program is no longer looked for afresh in every frame for the cars' glass",
-          "- Buy vehicles for multiplayer only, and tidy two screens on a phone",
-          "  - Every vehicle is free to drive in Career and Offline Mode",
-          "  - The radio's list of stations scrolls on a low screen",
-          "  - On the choice of bus, Back is at the top left and Drive is an icon at the top right"
+          "- Improve routes, traffic, and mobile controls"
         ]
       },
       {
-        "version": "0.2.4",
-        "day": "24 December 2026",
+        "version": "0.2.6",
+        "day": "26 December 2026",
         "lines": [
-          "- Hide unconfirmed bus prices until API responds"
-        ]
-      },
-      {
-        "version": "0.2.3",
-        "day": "24 December 2026",
-        "lines": [
-          "- Add three stations to the game radio"
-        ]
-      },
-      {
-        "version": "0.2.2",
-        "day": "24 December 2026",
-        "lines": [
-          "- Add a game-specific social sharing image"
+          "- Rework the phone HUD layout",
+          "- Animate game UI with Motion",
+          "- Add daily gifts and animated game dialogs"
         ]
       }
     ]
